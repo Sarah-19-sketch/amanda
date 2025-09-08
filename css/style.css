@@ -1,0 +1,89 @@
+
+body{
+  background-image: url('https://images.unsplash.com/photo-1501117716987-c8e0022b88b2?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-attachment: fixed;
+  background-blend-mode: overlay;
+  background-color: rgba(255,255,255,0.85);
+  font-family:'Segoe UI',sans-serif;
+  margin:0;
+  background:#f8f9fa;
+  color:#333;
+}
+.hero{
+  background:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+  color:white;
+  text-align:center;
+  padding:140px 20px;
+}
+.hero-text{
+  background:rgba(0,0,0,0.5);
+  display:inline-block;
+  padding:20px 40px;
+  border-radius:12px;
+}
+.navbar{
+  background:#222;
+  padding:10px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.navbar a{
+  color:#fff;
+  text-decoration:none;
+  padding:10px 18px;
+}
+section{
+  padding:50px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+.room{
+  background:#fff;
+  padding:20px;
+  border:1px solid #ddd;
+  margin:10px 0;
+  border-radius:8px;
+}
+ul{
+  list-style:square;
+  padding-left:20px;
+}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:15px;
+}
+.gallery-grid img{
+  width:100%;
+  border-radius:8px;
+}
+form input,form button{
+  display:block;
+  margin:10px 0;
+  padding:12px;
+  width:100%;
+  max-width:400px;
+}
+form button{
+  background:#007BFF;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+form button:hover{
+  background:#0056b3;
+}
+footer{
+  background:#333;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+.room-img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
